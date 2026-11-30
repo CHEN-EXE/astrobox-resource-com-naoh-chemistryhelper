@@ -40,49 +40,63 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "2.2.0",
-      "file_name": "downloads/com.naoh.chemistryhelper.release.2.2.0 (3).rpk",
-      "versionCode": 16,
+      "version": "2.6.0",
+      "file_name": "downloads/com.naoh.chemistryhelper.release.2.6.0 (1).rpk.",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.2.0",
-          "content": "添加免责声明\n键盘优化\n修复部分问题\n若仍有问题请到评论区/QQ群提交问题"
+          "version": "2.6.0",
+          "content": "修复了10Pro，红米手表5/6 在引导页无法进入首页的问题"
         }
       ]
     },
     "xmrw6": {
-      "version": "2.2.0",
-      "file_name": "downloads/com.naoh.chemistryhelper.release.2.2.0 (3).rpk",
-      "versionCode": 16,
+      "version": "2.6.0",
+      "file_name": "downloads/com.naoh.chemistryhelper.release.2.6.0 (1).rpk.",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.2.0",
-          "content": "添加免责声明\n键盘优化\n修复部分问题\n若仍有问题请到评论区/QQ群提交问题"
-        }
-      ]
-    },
-    "xmb9p": {
-      "version": "2.2.0",
-      "file_name": "downloads/com.naoh.chemistryhelper.release.2.2.0 (3).rpk",
-      "versionCode": 16,
-      "updatelogs": [
-        {
-          "version": "2.2.0",
-          "content": "添加免责声明\n键盘优化\n修复部分问题\n若仍有问题请到评论区/QQ群提交问题"
+          "version": "2.6.0",
+          "content": "修复了10Pro，红米手表5/6 在引导页无法进入首页的问题"
         }
       ]
     },
     "xmb10p": {
-      "version": "2.2.0",
-      "file_name": "downloads/com.naoh.chemistryhelper.release.2.2.0 (3).rpk",
-      "versionCode": 16,
+      "version": "2.6.0",
+      "file_name": "downloads/com.naoh.chemistryhelper.release.2.6.0 (1).rpk.",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.2.0",
-          "content": "添加免责声明\n键盘优化\n修复部分问题\n若仍有问题请到评论区/QQ群提交问题"
+          "version": "2.6.0",
+          "content": "修复了10Pro，红米手表5/6 在引导页无法进入首页的问题"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "2.6.0",
+      "file_name": "downloads/com.naoh.chemistryhelper.release.2.6.0 (1).rpk.",
+      "versionCode": 20,
+      "updatelogs": [
+        {
+          "version": "2.6.0",
+          "content": "修复了10Pro，红米手表5/6 在引导页无法进入首页的问题"
         }
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "2.6.0",
+      "strategy": "prompt",
+      "reason": "该版本可解决在引导页面无法进入首页的问题"
+    },
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "SimpleFetch"
+        }
+      ]
+    }
+  }
 }
